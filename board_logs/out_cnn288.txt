@@ -1,0 +1,15 @@
+PL clock set to 99.999 MHz
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 88.19% (254/288); cycles mean 498549 min 498549 max 498549
+wall time per inference (includes MMIO polling): 5.157 ms ; on-chip cycles 498549 -> 4.986 ms
+saved to board_results.csv
+PL clock set to 99.999 MHz
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 91.67% (264/288); cycles mean 1909461 min 1909461 max 1909461
+wall time per inference (includes MMIO polling): 19.268 ms ; on-chip cycles 1909461 -> 19.095 ms
+saved to board_results.csv
+PL clock set to 99.999 MHz
+weights loaded in 3.6 s
+288/288 vectors bit-exact; board accuracy 93.06% (268/288); cycles mean 7136661 min 7136661 max 7136661
+wall time per inference (includes MMIO polling): 71.544 ms ; on-chip cycles 7136661 -> 71.367 ms
+saved to board_results.csv

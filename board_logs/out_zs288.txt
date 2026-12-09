@@ -1,0 +1,72 @@
+=== snn_S_T2 zs
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 86.11% (248/288); cycles mean 493040 min 481759 max 503639
+wall time per inference (includes MMIO polling): 2.805 ms ; on-chip cycles 493040 -> 4.930 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_S_T4 zs
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 88.54% (255/288); cycles mean 1000524 min 972585 max 1024687
+wall time per inference (includes MMIO polling): 5.474 ms ; on-chip cycles 1000524 -> 10.005 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_S_T8 zs
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 91.32% (263/288); cycles mean 2012313 min 1927215 max 2087429
+wall time per inference (includes MMIO polling): 10.892 ms ; on-chip cycles 2012313 -> 20.123 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_S_T16 zs
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 92.36% (266/288); cycles mean 3966521 min 3791313 max 4177083
+wall time per inference (includes MMIO polling): 21.550 ms ; on-chip cycles 3966521 -> 39.665 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_M_T2 zs
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 90.62% (261/288); cycles mean 1635912 min 1561249 max 1694341
+wall time per inference (includes MMIO polling): 8.913 ms ; on-chip cycles 1635912 -> 16.359 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_M_T4 zs
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 90.97% (262/288); cycles mean 3328340 min 3206049 max 3462857
+wall time per inference (includes MMIO polling): 17.914 ms ; on-chip cycles 3328340 -> 33.283 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_M_T8 zs
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 89.24% (257/288); cycles mean 6728520 min 6354677 max 7107261
+wall time per inference (includes MMIO polling): 36.129 ms ; on-chip cycles 6728520 -> 67.285 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_M_T16 zs
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 93.75% (270/288); cycles mean 13217224 min 12551689 max 14032293
+wall time per inference (includes MMIO polling): 71.462 ms ; on-chip cycles 13217224 -> 132.172 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_L_T2 zs
+weights loaded in 3.5 s
+288/288 vectors bit-exact; board accuracy 89.93% (259/288); cycles mean 5937922 min 5641769 max 6253825
+wall time per inference (includes MMIO polling): 31.880 ms ; on-chip cycles 5937922 -> 59.379 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_L_T4 zs
+weights loaded in 3.4 s
+288/288 vectors bit-exact; board accuracy 90.97% (262/288); cycles mean 12280307 min 11578881 max 13037825
+wall time per inference (includes MMIO polling): 65.843 ms ; on-chip cycles 12280307 -> 122.803 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_L_T8 zs
+weights loaded in 3.5 s
+288/288 vectors bit-exact; board accuracy 92.01% (265/288); cycles mean 24762217 min 22998217 max 26743241
+wall time per inference (includes MMIO polling): 133.379 ms ; on-chip cycles 24762217 -> 247.622 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv
+=== snn_L_T16 zs
+weights loaded in 3.5 s
+288/288 vectors bit-exact; board accuracy 93.75% (270/288); cycles mean 48693590 min 45350081 max 52229881
+wall time per inference (includes MMIO polling): 262.692 ms ; on-chip cycles 48693590 -> 486.936 ms
+PMBus rails: ['2V5', 'SYZYGY_3V3', 'SYZYGY_VIO', 'SYZYGY_5V0', 'MGTA', 'INT', '1V2', 'AUX', 'PSDDR_HDMI', 'DP_3V3', '3V3', 'PSINTLP', 'PSAUX', 'PSINTFP', 'RPIO_3V3']
+saved to board_results.csv

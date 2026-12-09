@@ -1,0 +1,72 @@
+=== snn_S_T2 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 86.11% (248/288); cycles mean 997097 min 997097 max 997097
+wall time per inference (includes MMIO polling): 10.140 ms ; on-chip cycles 997097 -> 9.971 ms
+saved to board_results.csv
+=== snn_S_T4 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 88.54% (255/288); cycles mean 1994193 min 1994193 max 1994193
+wall time per inference (includes MMIO polling): 20.111 ms ; on-chip cycles 1994193 -> 19.942 ms
+saved to board_results.csv
+=== snn_S_T8 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 91.32% (263/288); cycles mean 3988385 min 3988385 max 3988385
+wall time per inference (includes MMIO polling): 40.052 ms ; on-chip cycles 3988385 -> 39.884 ms
+saved to board_results.csv
+=== snn_S_T16 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.3 s
+288/288 vectors bit-exact; board accuracy 92.36% (266/288); cycles mean 7976769 min 7976769 max 7976769
+wall time per inference (includes MMIO polling): 79.940 ms ; on-chip cycles 7976769 -> 79.768 ms
+saved to board_results.csv
+=== snn_M_T2 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 90.62% (261/288); cycles mean 3653033 min 3653033 max 3653033
+wall time per inference (includes MMIO polling): 36.704 ms ; on-chip cycles 3653033 -> 36.531 ms
+saved to board_results.csv
+=== snn_M_T4 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 90.97% (262/288); cycles mean 7306065 min 7306065 max 7306065
+wall time per inference (includes MMIO polling): 73.230 ms ; on-chip cycles 7306065 -> 73.061 ms
+saved to board_results.csv
+=== snn_M_T8 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 89.24% (257/288); cycles mean 14612129 min 14612129 max 14612129
+wall time per inference (includes MMIO polling): 146.290 ms ; on-chip cycles 14612129 -> 146.123 ms
+saved to board_results.csv
+=== snn_M_T16 dense
+PL clock set to 99.999 MHz
+weights loaded in 0.9 s
+288/288 vectors bit-exact; board accuracy 93.75% (270/288); cycles mean 29224257 min 29224257 max 29224257
+wall time per inference (includes MMIO polling): 292.417 ms ; on-chip cycles 29224257 -> 292.245 ms
+saved to board_results.csv
+=== snn_L_T2 dense
+PL clock set to 99.999 MHz
+weights loaded in 3.5 s
+288/288 vectors bit-exact; board accuracy 89.93% (259/288); cycles mean 13941545 min 13941545 max 13941545
+wall time per inference (includes MMIO polling): 139.591 ms ; on-chip cycles 13941545 -> 139.417 ms
+saved to board_results.csv
+=== snn_L_T4 dense
+PL clock set to 99.999 MHz
+weights loaded in 3.4 s
+288/288 vectors bit-exact; board accuracy 90.97% (262/288); cycles mean 27883089 min 27883089 max 27883089
+wall time per inference (includes MMIO polling): 279.003 ms ; on-chip cycles 27883089 -> 278.834 ms
+saved to board_results.csv
+=== snn_L_T8 dense
+PL clock set to 99.999 MHz
+weights loaded in 3.6 s
+288/288 vectors bit-exact; board accuracy 92.01% (265/288); cycles mean 55766177 min 55766177 max 55766177
+wall time per inference (includes MMIO polling): 557.839 ms ; on-chip cycles 55766177 -> 557.667 ms
+saved to board_results.csv
+=== snn_L_T16 dense
+PL clock set to 99.999 MHz
+weights loaded in 3.5 s
+288/288 vectors bit-exact; board accuracy 93.75% (270/288); cycles mean 111532353 min 111532353 max 111532353
+wall time per inference (includes MMIO polling): 1115.497 ms ; on-chip cycles 111532353 -> 1115.335 ms
+saved to board_results.csv
