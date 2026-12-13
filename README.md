@@ -1,7 +1,7 @@
-# Hardware-Aware Performance Analysis of Spiking and Convolutional Neural Networks for FPGA-Based Event Vision Sensors
+# Hardware-Aware Computational Crossover Analysis of Spiking and Convolutional Neural Networks for Event-Based Vision
 
 Code, per-run results and measurement files for the paper
-**"Hardware-Aware Performance Analysis of Spiking and Convolutional Neural Networks for FPGA-Based Event Vision Sensors"**
+**"Hardware-Aware Computational Crossover Analysis of Spiking and Convolutional Neural Networks for Event-Based Vision"**
 (D. Sai Charan, Mayur V. Katwe, Bhavana Agrawal, Chih-Peng Li; National Institute of Technology Raipur, India, and National Sun Yat-sen University, Taiwan).
 
 ## Overview
