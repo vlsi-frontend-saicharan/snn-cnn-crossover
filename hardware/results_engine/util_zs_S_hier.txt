@@ -1,0 +1,45 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  7 00:38:14 2026
+| Host         : sai running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file C:/fpga_full/util_zs_S_hier.txt
+| Design       : dvs_net_zs
+| Device       : xczu5eg-sfvc784-1-e
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------+-------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+|    Instance    |             Module            | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | URAM | DSP Blocks |
++----------------+-------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+| dvs_net_zs     |                         (top) |      17473 |      14905 |    2560 |    8 | 8802 |     55 |      8 |   20 |          5 |
+|   (dvs_net_zs) |                         (top) |         49 |         49 |       0 |    0 |   56 |      0 |      0 |    0 |          0 |
+|   u_fc         |                       fc_head |        410 |        408 |       0 |    2 |  839 |      2 |      1 |    0 |          0 |
+|     (u_fc)     |                       fc_head |        409 |        407 |       0 |    2 |  839 |      0 |      0 |    0 |          0 |
+|   u_l1         |                    conv_layer |       4952 |       4309 |     640 |    3 | 2034 |      2 |      1 |    5 |          4 |
+|     (u_l1)     |                    conv_layer |       3214 |       2571 |     640 |    3 | 2034 |      0 |      0 |    0 |          4 |
+|     g_vm.u_v   |       ram_sdp__parameterized0 |        721 |        721 |       0 |    0 |    0 |      0 |      0 |    5 |          0 |
+|     u_w        |       ram_sdp__parameterized1 |       1025 |       1025 |       0 |    0 |    0 |      2 |      0 |    0 |          0 |
+|   u_l2         |                 conv_layer_zs |       3988 |       3347 |     640 |    1 | 1944 |      2 |      1 |    5 |          1 |
+|     (u_l2)     |                 conv_layer_zs |       3252 |       2611 |     640 |    1 | 1944 |      0 |      0 |    0 |          1 |
+|     u_v        |       ram_sdp__parameterized5 |        731 |        731 |       0 |    0 |    0 |      0 |      0 |    5 |          0 |
+|   u_l3         | conv_layer_zs__parameterized0 |       4035 |       3394 |     640 |    1 | 1963 |      7 |      2 |    5 |          0 |
+|     (u_l3)     | conv_layer_zs__parameterized0 |       3303 |       2662 |     640 |    1 | 1963 |      0 |      0 |    0 |          0 |
+|     u_v        |       ram_sdp__parameterized8 |        729 |        729 |       0 |    0 |    0 |      0 |      0 |    5 |          0 |
+|   u_l4         | conv_layer_zs__parameterized1 |       3997 |       3356 |     640 |    1 | 1966 |     14 |      2 |    5 |          0 |
+|     (u_l4)     | conv_layer_zs__parameterized1 |       3269 |       2628 |     640 |    1 | 1966 |      0 |      0 |    0 |          0 |
+|     u_v        |      ram_sdp__parameterized11 |        728 |        728 |       0 |    0 |    0 |      0 |      0 |    5 |          0 |
++----------------+-------------------------------+------------+------------+---------+------+------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
